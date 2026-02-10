@@ -1,0 +1,4 @@
+The Calendar control is a graphical interface element used in web and desktop applications to allow users to view, navigate, and select dates (single or multiple) from a visual grid, ensuring data consistency for date-related inputs. 
+
+
+he newly selected date.
